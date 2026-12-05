@@ -1,0 +1,15 @@
+/example-checkout/Projects/inch/семинар 8 номер 4.1/bin/Debug/net6.0/семинар 8 номер 4.1
+/example-checkout/Projects/inch/семинар 8 номер 4.1/bin/Debug/net6.0/семинар 8 номер 4.1.deps.json
+/example-checkout/Projects/inch/семинар 8 номер 4.1/bin/Debug/net6.0/семинар 8 номер 4.1.runtimeconfig.json
+/example-checkout/Projects/inch/семинар 8 номер 4.1/bin/Debug/net6.0/семинар 8 номер 4.1.dll
+/example-checkout/Projects/inch/семинар 8 номер 4.1/bin/Debug/net6.0/семинар 8 номер 4.1.pdb
+/example-checkout/Projects/inch/семинар 8 номер 4.1/obj/Debug/net6.0/семинар 8 номер 4.1.csproj.AssemblyReference.cache
+/example-checkout/Projects/inch/семинар 8 номер 4.1/obj/Debug/net6.0/семинар 8 номер 4.1.GeneratedMSBuildEditorConfig.editorconfig
+/example-checkout/Projects/inch/семинар 8 номер 4.1/obj/Debug/net6.0/семинар 8 номер 4.1.AssemblyInfoInputs.cache
+/example-checkout/Projects/inch/семинар 8 номер 4.1/obj/Debug/net6.0/семинар 8 номер 4.1.AssemblyInfo.cs
+/example-checkout/Projects/inch/семинар 8 номер 4.1/obj/Debug/net6.0/семинар 8 номер 4.1.csproj.CoreCompileInputs.cache
+/example-checkout/Projects/inch/семинар 8 номер 4.1/obj/Debug/net6.0/семинар 8 номер 4.1.dll
+/example-checkout/Projects/inch/семинар 8 номер 4.1/obj/Debug/net6.0/refint/семинар 8 номер 4.1.dll
+/example-checkout/Projects/inch/семинар 8 номер 4.1/obj/Debug/net6.0/семинар 8 номер 4.1.pdb
+/example-checkout/Projects/inch/семинар 8 номер 4.1/obj/Debug/net6.0/семинар 8 номер 4.1.genruntimeconfig.cache
+/example-checkout/Projects/inch/семинар 8 номер 4.1/obj/Debug/net6.0/ref/семинар 8 номер 4.1.dll
